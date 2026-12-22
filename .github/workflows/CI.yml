@@ -60,7 +60,7 @@ jobs:
       # Codecov stopped accepting tokenless uploads, so this is skipped rather than
       # failed on a fork or a clone with no CODECOV_TOKEN set. Coverage is still
       # collected above either way.
-      - uses: codecov/codecov-action@v5
+      - uses: codecov/codecov-action@v7
         if: matrix.library && env.CODECOV_TOKEN != ''
         with:
           files: lcov.info
