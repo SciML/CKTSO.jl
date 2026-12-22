@@ -32,7 +32,7 @@ jobs:
           - version: '1'
             library: false
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       # CKTSO is not redistributable and has no JLL, but upstream publishes the Linux
       # build and the license key, so CI fetches them the same way a user would.
