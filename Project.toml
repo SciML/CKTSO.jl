@@ -1,7 +1,7 @@
 name = "CKTSO"
 uuid = "8e543fc2-2ef1-4e2d-a99e-39beaa046845"
 authors = ["Jash Ambaliya"]
-version = "0.1.1"
+version = "0.1.2"
 
 [deps]
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
@@ -9,6 +9,9 @@ LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
 
 [compat]
+Libdl = "1.10"
+LinearAlgebra = "1.10"
+SparseArrays = "1.10"
 julia = "1.10"
 
 [extras]
