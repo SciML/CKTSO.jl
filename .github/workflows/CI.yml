@@ -47,7 +47,7 @@ jobs:
           curl -fsSL "$base/license/cktso.lic" -o "$HOME/cktso/cktso.lic"
           echo "CKTSO_LIBRARY=$HOME/cktso/libcktso_l.so" >> "$GITHUB_ENV"
 
-      - uses: julia-actions/setup-julia@v2
+      - uses: julia-actions/setup-julia@v3
         with:
           version: ${{ matrix.version }}
           arch: x64
