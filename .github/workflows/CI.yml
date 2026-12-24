@@ -32,7 +32,7 @@ jobs:
           - version: '1'
             library: false
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       # CKTSO is not redistributable and has no JLL, but upstream publishes the Linux
       # build and the license key, so CI fetches them the same way a user would.
@@ -47,11 +47,11 @@ jobs:
           curl -fsSL "$base/license/cktso.lic" -o "$HOME/cktso/cktso.lic"
           echo "CKTSO_LIBRARY=$HOME/cktso/libcktso_l.so" >> "$GITHUB_ENV"
 
-      - uses: julia-actions/setup-julia@v2
+      - uses: julia-actions/setup-julia@v3
         with:
           version: ${{ matrix.version }}
           arch: x64
-      - uses: julia-actions/cache@v2
+      - uses: julia-actions/cache@v3
       - uses: julia-actions/julia-buildpkg@v1
       - uses: julia-actions/julia-runtest@v1
 
