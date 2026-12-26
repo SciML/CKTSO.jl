@@ -18,7 +18,7 @@ module CKTSO
 
 using Libdl: Libdl
 using LinearAlgebra: LinearAlgebra, ldiv!
-using SparseArrays: SparseArrays, SparseMatrixCSC, nonzeros, rowvals, getcolptr
+using SparseArrays: SparseMatrixCSC, nonzeros, rowvals, getcolptr
 
 export CKTSOSolver, cktso, cktso!
 
